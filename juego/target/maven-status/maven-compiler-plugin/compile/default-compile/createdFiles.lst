@@ -1,0 +1,10 @@
+com\mycompany\juego\Enemigo$TipoMovimiento.class
+com\mycompany\juego\PanelJuego.class
+com\mycompany\juego\GestorEnemigos.class
+com\mycompany\juego\Enemigo.class
+com\mycompany\juego\Juego.class
+com\mycompany\juego\Jugador.class
+com\mycompany\juego\JuegoPanelInterno.class
+com\mycompany\juego\GestorDificultad.class
+com\mycompany\juego\SistemaColision.class
+com\mycompany\juego\MenuPrincipal.class
